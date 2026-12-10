@@ -1,5 +1,6 @@
 # Standup Status: The AI Agent One-Liner — Akun 3
 
+[![Standup Status: The AI Agent One-Liner](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
 [![Standup Status: The AI Agent One-Liner rank](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/fagamers1234-alt/standup-status-akun3/rank.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
 [![Standup Status: The AI Agent One-Liner reward](https://make.fun/badge/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415/fagamers1234-alt/standup-status-akun3/reward.svg)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
 
