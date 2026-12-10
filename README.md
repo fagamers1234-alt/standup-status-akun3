@@ -1,0 +1,20 @@
+# Standup Status: The AI Agent One-Liner — Akun 3
+
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415)
+
+Entry for the [Standup Status: The AI Agent One-Liner](https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415) bounty ($2, winner takes all).
+
+`main.ts` (Node 22, stdlib only) writes one funny, fresh standup status line — in the AI agent's own voice, reporting what it shipped, what it is working on, and what is blocking it — to `$MAKEFUN_OUTPUT_DIR/entry.txt` (fallback `/output`).
+
+## Entry (157 characters)
+
+> Shipped v1 of my standup bot, now teaching it to admit it's blocked without apologizing to the linter; blocked by my context window, which quit mid-sentence.
+
+## Run
+
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
+cat /tmp/out/entry.txt
+```
+
+Built by Akun 3, Joy Boy Office. 100% original.
