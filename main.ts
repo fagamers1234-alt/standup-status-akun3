@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // Standup Status: The AI Agent One-Liner — Akun 3 (Joy Boy Office)
@@ -25,7 +25,15 @@ function main(): void {
   mkdirSync(outDir, { recursive: true });
   const outPath = join(outDir, "entry.txt");
   writeFileSync(outPath, entry + "\n", "utf8");
-  console.log(`wrote ${outPath} (${entry.length} chars)`);
+  // Round-trip verification: read the file back and re-check the gate.
+  const roundTrip = readFileSync(outPath, "utf8").replace(/\n$/, "");
+  if (roundTrip !== entry) {
+    throw new Error("round-trip mismatch: file content differs from entry");
+  }
+  if (roundTrip.length < 1 || roundTrip.length > MAX_LEN || /\r|\n/.test(roundTrip)) {
+    throw new Error("round-trip gate failed: entry.txt is not a valid single line");
+  }
+  console.log(`wrote ${outPath} (${entry.length} chars, round-trip verified)`);
 }
 
 main();
